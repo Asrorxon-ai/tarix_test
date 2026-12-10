@@ -1,0 +1,153 @@
+:root {
+  --coffee-bg-1: #f7f1eb;
+  --coffee-bg-2: #eadccf;
+  --coffee-card: #fffdfb;
+  --coffee-cream: #f2e6da;
+  --coffee-border: #d7c0aa;
+  --coffee-accent: #7f4f24;
+  --coffee-accent-hover: #582f0e;
+  --coffee-dark: #3b2314;
+  --coffee-text: #4a3222;
+  --coffee-muted: #7c5e48;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--coffee-text);
+  background: radial-gradient(circle at top left, #fdfaf7 0%, var(--coffee-bg-1) 45%, var(--coffee-bg-2) 100%);
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: "Lora", Georgia, serif;
+}
+
+/* Uiverse.io uslubida yorug'lik o'tuvchi (shine) tugma effekti */
+.coffee-btn {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #8c5828 0%, #582f0e 100%);
+  color: #fffaf5;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+}
+
+.coffee-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 70%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.28),
+    transparent
+  );
+  transform: skewX(-22deg);
+  transition: left 0.55s ease;
+}
+
+.coffee-btn:hover:not(:disabled)::before {
+  left: 140%;
+}
+
+.coffee-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(59, 35, 20, 0.24);
+}
+
+.coffee-btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.coffee-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Uiverse.io uslubida variant kartalari */
+.coffee-option {
+  background: #fffdfb;
+  border: 1.5px solid var(--coffee-border);
+  transition: all 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.coffee-option:hover:not(:disabled) {
+  transform: translateX(7px);
+  border-color: var(--coffee-accent);
+  background: #fdf6ef;
+  box-shadow: 0 8px 18px rgba(127, 79, 36, 0.12);
+}
+
+.coffee-option.selected {
+  border: 2px solid #582f0e;
+  background: linear-gradient(90deg, #f5e6d6 0%, #faefe4 100%);
+  box-shadow: 0 6px 16px rgba(88, 47, 14, 0.14);
+}
+
+/* Savol raqamlari (pill) */
+.coffee-pill {
+  transition: all 0.2s ease;
+}
+
+.coffee-pill:hover {
+  transform: translateY(-3px) scale(1.05);
+  border-color: var(--coffee-accent) !important;
+}
+
+/* Suzuvchi (floating) taymer va modal animatsiyalari */
+@keyframes floatLatte {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes modalBackdropIn {
+  from {
+    opacity: 0;
+    backdrop-filter: blur(0px);
+  }
+  to {
+    opacity: 1;
+    backdrop-filter: blur(6px);
+  }
+}
+
+.float-badge {
+  animation: floatLatte 3s ease-in-out infinite;
+}
+
+.thankyou-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(43, 24, 12, 0.58);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 9999;
+  animation: modalBackdropIn 0.35s ease forwards;
+}
+
+.thankyou-modal {
+  width: 100%;
+  max-width: 520px;
+  background: linear-gradient(160deg, #fffdfb 0%, #f5e9dc 100%);
+  border: 2px solid #c9ab8d;
+  border-radius: 20px;
+  padding: 32px 28px;
+  text-align: center;
+  box-shadow: 0 24px 60px rgba(43, 24, 12, 0.35);
+}

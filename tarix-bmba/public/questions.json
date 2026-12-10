@@ -1,0 +1,1336 @@
+[
+  {
+    "id": 1,
+    "type": "closed",
+    "topic": "Qadimgi dunyo tarixi",
+    "question": "Mil.avv. 329-yilda Aleksandr Makedonskiy qo‘shinlariga qarshi Maroqanda atrofida partizanlik urushini olib borgan mahalliy sarkarda kim edi?",
+    "options": ["Spitamen", "Oksiart", "Bess", "Frada"],
+    "answer": "Spitamen",
+    "explanation": "Spitamen So‘g‘diyonada makedon bosqinchilariga qarshi 3 yil davomida (mil.avv. 329–327-yillar) shiddatli kurash olib borgan."
+  },
+  {
+    "id": 2,
+    "type": "closed",
+    "topic": "Qadimgi dunyo tarixi",
+    "question": "Qadimgi Baqtriya davlatining poytaxti qaysi shahar bo‘lgan?",
+    "options": ["Zariaspa (Baxtra)", "Afrosiyob", "Tuproqqal'a", "Erkurgan"],
+    "answer": "Zariaspa (Baxtra)",
+    "explanation": "Qadimgi Baqtriyaning markazi Zariaspa (keyinchalik Balx deb atalgan) shahri bo‘lgan."
+  },
+  {
+    "id": 3,
+    "type": "closed",
+    "topic": "Qadimgi dunyo tarixi",
+    "question": "Kushon podsholigi davrida buddizm dinini davlat dini darajasiga ko‘targan hukmdor kim?",
+    "options": ["Kanishka I", "Kujula Kadfiz", "Vima Kadfiz", "Vasudeva"],
+    "answer": "Kanishka I",
+    "explanation": "Kanishka I hukmronligi davrida (I asr oxiri – II asr boshi) buddizm keng yoyilib, poytaxt Purushapuraga ko‘chirilgan."
+  },
+  {
+    "id": 4,
+    "type": "closed",
+    "topic": "Qadimgi dunyo tarixi",
+    "question": "Qadimgi Rimda 'Ikkinchi Puni urushi' davrida Kann jangida rimliklarni tor-mor keltirgan Karfagen sarkardasi kim?",
+    "options": ["Gannibal", "Gamilkar Barka", "Asdrubal", "Ssipion"],
+    "answer": "Gannibal",
+    "explanation": "Mil.avv. 216-yilda Kann jangida Gannibal yarim oy taktikasini qo‘llab Rim armiyasini qurshovga olib mag‘lub etgan."
+  },
+  {
+    "id": 5,
+    "type": "closed",
+    "topic": "Qadimgi dunyo tarixi",
+    "question": "Ahamoniylar hukmdori Doro I qaysi sak qabilalari ustiga yurish qilib, ularning yo‘lboshchisi Skunxani asir olgan?",
+    "options": ["Sak-tigraxauda", "Sak-xaumavarka", "Sak-tiay-taradarayya", "Massagetlar"],
+    "answer": "Sak-tigraxauda",
+    "explanation": "Behistun qoyatosh bitiklarida Doro I o‘tkir uchli kigiz qalpoq kiyuvchi sak-tigraxaudalar ustidan g‘alaba qozongani yozilgan."
+  },
+  {
+    "id": 6,
+    "type": "closed",
+    "topic": "Ilk o‘rta asrlar",
+    "question": "Eftaliylar davlati qaysi yillar oralig‘ida O‘rta Osiyoda hukmronlik qilgan?",
+    "options": ["V asr o‘rtalari – VI asr 60-yillari", "III – IV asrlar", "VI – VIII asrlar", "IV asr – V asr boshi"],
+    "answer": "V asr o‘rtalari – VI asr 60-yillari",
+    "explanation": "Eftaliylar 420-yillardan boshlab kuchayib, 563–567-yillarda Turk xoqonligi va Sosoniylar ittifoqi zarbasidan qulagan."
+  },
+  {
+    "id": 7,
+    "type": "closed",
+    "topic": "Ilk o‘rta asrlar",
+    "question": "Turk xoqonligi ikki qismga (G‘arbiy va Sharqiy xoqonliklarga) qaysi yili bo‘linib ketgan?",
+    "options": ["603-yil", "552-yil", "581-yil", "630-yil"],
+    "answer": "603-yil",
+    "explanation": "Ichki nizolar va Xitoyning Suy sulolasi aralashuvi natijasida 603-yilda Turk xoqonligi rasman ikkiga bo‘lingan."
+  },
+  {
+    "id": 8,
+    "type": "closed",
+    "topic": "Ilk o‘rta asrlar",
+    "question": "Movarounnahrda 'Oq kiyimlilar' qo‘zg‘oloniga boshchilik qilgan Hoshim ibn Hakimning laqabi nima edi?",
+    "options": ["Muqanna", "Rofe ibn Lays", "Abu Muslim", "G‘urak"],
+    "answer": "Muqanna",
+    "explanation": "Yuziga yashil parda tutib yurgani uchun arablar unga 'Muqanna' (niqobdor) laqabini berganlar (776–783-yillar qo‘zg‘oloni)."
+  },
+  {
+    "id": 9,
+    "type": "closed",
+    "topic": "O‘rta asrlar (IX–XII asrlar)",
+    "question": "Somoniylar davlatida bosh vazir devoni qanday nomlangan?",
+    "options": ["Devoni vaziri buzurg", "Devoni mustavfiy", "Devoni amid", "Devoni muhtasib"],
+    "answer": "Devoni vaziri buzurg",
+    "explanation": "Somoniylarda 10 ta devon bo‘lib, barcha devonlar ustidan nazorat qiluvchi bosh vazir mahkamasi Devoni vaziri buzurg deyilgan."
+  },
+  {
+    "id": 10,
+    "type": "closed",
+    "topic": "O‘rta asrlar (IX–XII asrlar)",
+    "question": "Qoraxoniylar davlatida yer egaligining harbiy xizmat evaziga beriladigan shakli nima deb atalgan?",
+    "options": ["Iqto", "Suyurg‘ol", "Tanho", "Vaqf"],
+    "answer": "Iqto",
+    "explanation": "Qoraxoniylar va Saljuqiylar davrida davlat oldidagi xizmatlari uchun beriladigan yer-mulk 'iqto', egasi esa 'iqtodor' deb atalgan."
+  },
+  {
+    "id": 11,
+    "type": "closed",
+    "topic": "O‘rta asrlar (IX–XII asrlar)",
+    "question": "Xorazmshoh Alouddin Muhammad davrida O‘tror fojiasi qaysi yili sodir bo‘lgan?",
+    "options": ["1218-yil", "1219-yil", "1220-yil", "1221-yil"],
+    "answer": "1218-yil",
+    "explanation": "1218-yilda O‘tror hokimi Inolchiq Chingizxon savdo karvonini talatib, elchilarni qatl ettirishi mo‘g‘ul bosqiniga bahona bo‘lgan."
+  },
+  {
+    "id": 12,
+    "type": "closed",
+    "topic": "Mo‘g‘ullar davri",
+    "question": "Chig‘atoy ulusida pul islohoti o‘tkazib, mamlakatda yagona kumush tanga (kepakiy) joriy etgan xon kim?",
+    "options": ["Kebekxon", "Qozonxon", "Tarmashirinxon", "Do‘vaxоn"],
+    "answer": "Kebekxon",
+    "explanation": "Kebekxon (1318–1326) poytaxtni Qarshiga ko‘chirib, ma'muriy (tumanlarga bo‘lish) va pul islohotlarini o‘tkazgan."
+  },
+  {
+    "id": 13,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temurning To‘xtamishxonga qarshi Qunduzcha jangi qaysi yili bo‘lib o‘tgan?",
+    "options": ["1391-yil 18-iyun", "1395-yil 15-aprel", "1389-yil", "1402-yil 20-iyul"],
+    "answer": "1391-yil 18-iyun",
+    "explanation": "1391-yil 18-iyunda hozirgi Samara va Chistopol oralig‘idagi Qunduzcha mavzesida Amir Temur To‘xtamishxon ustidan g‘alaba qozongan."
+  },
+  {
+    "id": 14,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Mirzo Ulug‘bek tomonidan 1428-yilda o‘tkazilgan pul islohotida zarb etilgan mis tangalar nima deb atalgan?",
+    "options": ["Fulusi adliya", "Tanga", "Miri", "Shohruxiy"],
+    "answer": "Fulusi adliya",
+    "explanation": "Ulug‘bek 1428-yilda ichki savdoni tartibga solish uchun vazni aniq 'fulusi adliya' (adolatli chaqa) tangalarini chiqargan."
+  },
+  {
+    "id": 15,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Zahiriddin Muhammad Bobur qaysi yili Kobul shahrini egallab, u yerda o‘z hokimiyatini o‘rnatgan?",
+    "options": ["1504-yil", "1501-yil", "1511-yil", "1526-yil"],
+    "answer": "1504-yil",
+    "explanation": "Movarounnahrni tark etgan Bobur 1504-yilda Kobul va G‘aznani egallab, keyinchalik Hindistonga yurish uchun tayanch yaratgan."
+  },
+  {
+    "id": 16,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Buxoro xonligida Shayboniylar sulolasi hukmronligi qaysi yili yakun topgan?",
+    "options": ["1601-yil", "1598-yil", "1510-yil", "1747-yil"],
+    "answer": "1601-yil",
+    "explanation": "So‘nggi shayboniy Pirmuhammadxon II halok bo‘lgach, 1601-yilda taxtga Ashtarxoniylar (Joniylar) sulolasi kelgan."
+  },
+  {
+    "id": 17,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Buxoro amirligida Mang‘itlar sulolasiga asos solgan Muhammad Rahimbiy qaysi yili o‘zini 'Amir' deb e'lon qilgan?",
+    "options": ["1756-yil", "1747-yil", "1753-yil", "1785-yil"],
+    "answer": "1756-yil",
+    "explanation": "Muhammad Rahimbiy 1756-yilda o‘zini amir deb e'lon qilib, Buxoro davlatini amirlik sifatida boshqara boshlagan."
+  },
+  {
+    "id": 18,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Xiva xonligida Qo‘ng‘irotlar sulolasidan birinchi bo‘lib o‘zini rasman 'Xon' deb e'lon qilgan hukmdor kim?",
+    "options": ["Eltuzarxon", "Muhammad Amin inoq", "Muhammad Rahimxon I", "Olloqulixon"],
+    "answer": "Eltuzarxon",
+    "explanation": "1804-yilda Eltuzarxon soxta chingiziy xon Abulg‘ozi V ni taxtdan tushirib, o‘zini Xiva xoni deb e'lon qilgan."
+  },
+  {
+    "id": 19,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Qo‘qon xonligida qaysi hukmdor davrida Toshkent va Dashti Qipchoq hududlari xonlik tarkibiga qo‘shib olingan?",
+    "options": ["Olimxon", "Norbo‘tabiy", "Umarxon", "Muhammad Alixon"],
+    "answer": "Olimxon",
+    "explanation": "Olimxon (1798–1810) muntazam qo‘shin tuzib, Toshkent, Chimkent va Turkiston hududlarini Qo‘qon xonligiga bo‘ysundirgan."
+  },
+  {
+    "id": 20,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Turkiston general-gubernatorligi qaysi yili tashkil etilgan va uning birinchi general-gubernatori kim edi?",
+    "options": ["1867-yil, K.P. Kaufman", "1865-yil, M.G. Chernyayev", "1868-yil, M.D. Skobelev", "1876-yil, A.N. Kuropatkin"],
+    "answer": "1867-yil, K.P. Kaufman",
+    "explanation": "1867-yil 11-iyulda Turkiston general-gubernatorligi tuzilib, K.P. Kaufman birinchi general-gubernator etib tayinlangan."
+  },
+  {
+    "id": 21,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1898-yilda Andijonda podsho Rossiyasi mustamlakachiligiga qarshi ko‘tarilgan qo‘zg‘olonga kim rahbarlik qilgan?",
+    "options": ["Muhammad Ali eshon (Dukchi Eshon)", "Po‘latxon", "Qurbonjon dodxoh", "Yetimxon"],
+    "answer": "Muhammad Ali eshon (Dukchi Eshon)",
+    "explanation": "1898-yil may oyida Mingtepalik Muhammad Ali eshon boshchiligida Andijon garnizoniga hujum uyushtirilgan."
+  },
+  {
+    "id": 22,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "O‘zbek milliy dramaturgiyasining ilk namunasi bo‘lgan 'Padarkush' pyesasi kim tomonidan yozilgan?",
+    "options": ["Mahmudxo‘ja Behbudiy", "Abdurauf Fitrat", "Abdulla Avloniy", "Munavvarqori Abdurashidxonov"],
+    "answer": "Mahmudxo‘ja Behbudiy",
+    "explanation": "Mahmudxo‘ja Behbudiy 1911-yilda 'Padarkush' dramasini yozgan va u 1914-yilda Samarqandda sahnalashtirilgan."
+  },
+  {
+    "id": 23,
+    "type": "closed",
+    "topic": "XX asr O‘zbekiston tarixi",
+    "question": "Turkiston Muxtoriyati qaysi sanada e'lon qilingan?",
+    "options": ["1917-yil 27-noyabr", "1917-yil 25-oktabr", "1918-yil 19-fevral", "1920-yil 2-sentabr"],
+    "answer": "1917-yil 27-noyabr",
+    "explanation": "Qo‘qonda o‘tkazilgan Butunturkiston musulmonlarining IV favqulodda qurultoyida 1917-yil 27-noyabrda Turkiston Muxtoriyati e'lon qilingan."
+  },
+  {
+    "id": 24,
+    "type": "closed",
+    "topic": "XX asr O‘zbekiston tarixi",
+    "question": "O‘zbekiston SSR tashkil etilganligi to‘g‘risidagi Deklaratsiya qaysi yili qabul qilingan?",
+    "options": ["1925-yil fevral", "1924-yil oktabr", "1929-yil", "1936-yil"],
+    "answer": "1925-yil fevral",
+    "explanation": "1925-yil fevralda Buxoroda bo‘lib o‘tgan O‘zbekiston Sovetlarining I ta'sis qurultoyida O‘zbekiston SSR tuzilganligi rasman e'lon qilingan."
+  },
+  {
+    "id": 25,
+    "type": "closed",
+    "topic": "XX asr O‘zbekiston tarixi",
+    "question": "Ikkinchi jahon urushi yillarida O‘zbekistonga nechta sanoat korxonasi evakuatsiya qilingan?",
+    "options": ["100 dan ortiq", "50 ta", "300 ta", "25 ta"],
+    "answer": "100 dan ortiq",
+    "explanation": "1941–1942-yillarda frontoldi hududlaridan O‘zbekistonga 100 dan ortiq yirik zavod va fabrikalar ko‘chirib keltirilgan."
+  },
+  {
+    "id": 26,
+    "type": "closed",
+    "topic": "Jahon tarixi (O‘rta asrlar)",
+    "question": "Angliyada qirol hokimiyatini cheklagan 'Buyuk ozodlik xartiyasi' (Magna Carta) qaysi yili imzolangan?",
+    "options": ["1215-yil", "1066-yil", "1265-yil", "1337-yil"],
+    "answer": "1215-yil",
+    "explanation": "1215-yilda ingliz baroni va ritsarlari qirol Ioann Yersizni 'Buyuk ozodlik xartiyasi'ni imzolashga majbur qilgan."
+  },
+  {
+    "id": 27,
+    "type": "closed",
+    "topic": "Jahon tarixi (O‘rta asrlar)",
+    "question": "1453-yilda Usmonli turklar sultoni Mehmed II Fotih qaysi shaharni egallab, Vizantiya imperiyasiga barham berdi?",
+    "options": ["Konstantinopol", "Adrianopol", "Iyerusalim", "Belgrad"],
+    "answer": "Konstantinopol",
+    "explanation": "1453-yil 29-mayda Konstantinopol fath etilishi bilan ming yillik Vizantiya imperiyasi qulagan."
+  },
+  {
+    "id": 28,
+    "type": "closed",
+    "topic": "Jahon tarixi (Yangi davr)",
+    "question": "AQSH Mustaqillik deklaratsiyasining asosiy muallifi kim bo‘lgan?",
+    "options": ["Tomas Jefferson", "Jorj Vashington", "Benjamin Franklin", "Avraam Linkoln"],
+    "answer": "Tomas Jefferson",
+    "explanation": "1776-yil 4-iyulda qabul qilingan AQSH Mustaqillik deklaratsiyasining matnini Tomas Jefferson tuzgan."
+  },
+  {
+    "id": 29,
+    "type": "closed",
+    "topic": "Jahon tarixi (Yangi davr)",
+    "question": "Buyuk Fransuz inqilobi qaysi voqea bilan boshlangan?",
+    "options": ["Bastiliya qal'asining egallanishi (1789-yil 14-iyul)", "Termidor to‘ntarishi", "Vaterloo jangi", "Direktoriya tuzilishi"],
+    "answer": "Bastiliya qal'asining egallanishi (1789-yil 14-iyul)",
+    "explanation": "1789-yil 14-iyulda Parij aholisi qirol istibdodi ramzi bo‘lgan Bastiliya qal'asini ishg‘ol qilgan."
+  },
+  {
+    "id": 30,
+    "type": "closed",
+    "topic": "Jahon tarixi (Yangi davr)",
+    "question": "Yaponiyada 1868-yilda boshlangan va mamlakatni modernizatsiya qilishga qaratilgan islohotlar tarixda qanday nom olgan?",
+    "options": ["Meydzi inqilobi (islohotlari)", "Syogunat davri", "Tanzimat", "Xalq inqilobi"],
+    "answer": "Meydzi inqilobi (islohotlari)",
+    "explanation": "Imperator Mutsuhito davrida (1868) syogunat tugatilib, 'Meydzi' (ma'rifatli boshqaruv) islohotlari o‘tkazilgan."
+  },
+  {
+    "id": 31,
+    "type": "closed",
+    "topic": "Jahon tarixi (Eng yangi davr)",
+    "question": "Birinchi jahon urushi yakunida Germaniya bilan Versal tinchlik shartnomasi qaysi yili imzolangan?",
+    "options": ["1919-yil 28-iyun", "1918-yil 11-noyabr", "1920-yil 10-yanvar", "1922-yil"],
+    "answer": "1919-yil 28-iyun",
+    "explanation": "Parij tinchlik konferensiyasi yakunida 1919-yil 28-iyunda Versal saroyida Germaniya bilan sulh imzolangan."
+  },
+  {
+    "id": 32,
+    "type": "closed",
+    "topic": "Jahon tarixi (Eng yangi davr)",
+    "question": "Birlashgan Millatlar Tashkiloti (BMT) Ustavi qaysi shaharda va qachon qabul qilingan?",
+    "options": ["San-Fransisko, 1945-yil 26-iyun", "Nyu-York, 1945-yil 24-oktabr", "Yalta, 1945-yil fevral", "Potsdam, 1945-yil iyul"],
+    "answer": "San-Fransisko, 1945-yil 26-iyun",
+    "explanation": "1945-yil 26-iyunda San-Fransisko konferensiyasida 50 davlat BMT Ustavini imzolagan (24-oktabrda kuchga kirgan)."
+  },
+  {
+    "id": 33,
+    "type": "closed",
+    "topic": "Mustaqil O‘zbekiston tarixi",
+    "question": "O‘zbekiston Respublikasi qaysi sanada Birlashgan Millatlar Tashkilotiga (BMT) a'zo bo‘lgan?",
+    "options": ["1992-yil 2-mart", "1991-yil 31-avgust", "1992-yil 8-dekabr", "1993-yil 29-sentabr"],
+    "answer": "1992-yil 2-mart",
+    "explanation": "1992-yil 2-martda BMT Bosh Assambleyasining 46-sessiyasida O‘zbekiston BMTning teng huquqli a'zosiga aylangan."
+  },
+  {
+    "id": 34,
+    "type": "closed",
+    "topic": "Mustaqil O‘zbekiston tarixi",
+    "question": "O‘zbekiston Respublikasining milliy valyutasi — so‘m qaysi sanadan muomalaga kiritilgan?",
+    "options": ["1994-yil 1-iyul", "1993-yil 15-noyabr", "1992-yil 1-iyul", "1995-yil 1-yanvar"],
+    "answer": "1994-yil 1-iyul",
+    "explanation": "1993-yil noyabrda vaqtinchalik so‘m-kupon kiritilgan bo‘lsa, 1994-yil 1-iyuldan doimiy milliy valyuta — so‘m muomalaga chiqarilgan."
+  },
+  {
+    "id": 35,
+    "type": "closed",
+    "topic": "Mustaqil O‘zbekiston tarixi",
+    "question": "Shanxay Hamkorlik Tashkiloti (SHHT) qaysi yili tashkil etilgan va O‘zbekiston unga qachon qo‘shilgan?",
+    "options": ["2001-yil (ta'sischi a'zo sifatida)", "1996-yil", "2005-yil", "2017-yil"],
+    "answer": "2001-yil (ta'sischi a'zo sifatida)",
+    "explanation": "1996-yilda 'Shanxay beshligi' tuzilgan, 2001-yil 15-iyunda O‘zbekiston qo‘shilishi bilan tashkilot SHHT nomini olgan."
+  },
+  {
+    "id": 36,
+    "type": "open",
+    "topic": "Qadimgi dunyo tarixi",
+    "question": "Yunon tarixchisi Gerodot o‘zining 'Tarix' asarida massagetlar malikasi To‘maris bilan jangda halok bo‘lgan fors shohining ismini yozib qoldirgan. U kim edi? (Faqat ismini yozing)",
+    "answer": "Kir II | Kir",
+    "explanation": "Mil.avv. 530-yilda Ahamoniylar shohi Kir II massagetlar ustiga yurish qilib, To‘maris qo‘shinidan mag‘lub bo‘lgan va jangda halok bo‘lgan."
+  },
+  {
+    "id": 37,
+    "type": "open",
+    "topic": "Ilk o‘rta asrlar",
+    "question": "Arab sarkardasi Qutayba ibn Muslim qaysi yili Buxoro shahrini uzil-kesil egallagan? (Faqat yilni raqamda yozing)",
+    "answer": "709 | 709-yil",
+    "explanation": "Qutayba ibn Muslim 706–709-yillardagi yurishlaridan so‘ng 709-yilda Buxoroni egallab, u yerda arab garnizonini joylashtirgan."
+  },
+  {
+    "id": 38,
+    "type": "open",
+    "topic": "O‘rta asrlar (IX–XII asrlar)",
+    "question": "Somoniylar sulolasining eng yirik hukmdori Ismoil Somoniy qaysi yili Buxoroda taxtga o‘tirgan? (Faqat yilni yozing)",
+    "answer": "892 | 892-yil",
+    "explanation": "Akasi Nasr vafotidan so‘ng 892-yilda Ismoil Somoniy Movarounnahrning yagona hukmdoriga aylangan."
+  },
+  {
+    "id": 39,
+    "type": "open",
+    "topic": "O‘rta asrlar (IX–XII asrlar)",
+    "question": "Xorazmshoh Jaloliddin Manguberdi Chingizxon qo‘shinlariga qarshi Hind daryosi bo‘yidagi mashhur jangni qaysi yili o‘tkazgan? (Faqat yilni yozing)",
+    "answer": "1221 | 1221-yil",
+    "explanation": "1221-yil noyabr oyida Sind (Hind) daryosi bo‘yida tengsiz jangda Jaloliddin Manguberdi daryodan otda sakrab o‘tib ketgan."
+  },
+  {
+    "id": 40,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temur Usmonli turklar sultoni Boyazid Yildirimni qaysi jangda mag‘lubiyatga uchratgan? (Shahar nomini yozing)",
+    "answer": "Anqara | Anqara jangi",
+    "explanation": "1402-yil 20-iyulda Anqara yaqinidagi Chibuqobod mavzesida Amir Temur Boyazid I qo‘shinini tor-mor keltirgan."
+  },
+  {
+    "id": 41,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Mirzo Ulug‘bekning mashhur astronomik jadvali nima deb nomlanadi? (Ikkita so‘z bilan yozing)",
+    "answer": "Ziji Ko‘ragoniy | Ziji jadidi Ko‘ragoniy",
+    "explanation": "Mirzo Ulug‘bek Samarqand rasadxonasida 1018 ta yulduzning koordinatalarini o‘z ichiga olgan 'Ziji jadidi Ko‘ragoniy' asarini yaratgan."
+  },
+  {
+    "id": 42,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "1512-yilda G‘ijduvon jangida Shayboniylar (Ubaydullaxon) qaysi davlat qo‘shinlari ustidan g‘alaba qozongan? (Sulola/davlat nomini yozing)",
+    "answer": "Safaviylar | Eron",
+    "explanation": "1512-yil noyabrda G‘ijduvon jangida Ubaydullaxon boshchiligidagi o‘zbek qo‘shinlari Eron Safaviylari sarkardasi Najmi Soniy armiyasini mag‘lub etgan."
+  },
+  {
+    "id": 43,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Buxoro xonligida XVI asrda 'Abdullanoma' ('Sharafnomayi shohiy') asarini yozgan tarixchi kim? (Ismini yozing)",
+    "answer": "Hofiz Tanish Buxoriy | Hofiz Tanish",
+    "explanation": "Hofiz Tanish ibn Mir Muhammad Buxoriy Abdullaxon II ning harbiy yurishlari va davlat boshqaruvini 'Abdullanoma' asarida yoritgan."
+  },
+  {
+    "id": 44,
+    "type": "open",
+    "topic": "Mustamlaka davri",
+    "question": "Rossiya imperiyasi va Buxoro amirligi o‘rtasidagi Zirabuloq jangi qaysi yili bo‘lib o‘tgan? (Faqat yilni yozing)",
+    "answer": "1868 | 1868-yil",
+    "explanation": "1868-yil 2–3-iyun kunlari Zirabuloq tepaligida amir Muzaffar qo‘shinlari mag‘lub bo‘lgach, Buxoro Rossiya protektoratiga aylangan."
+  },
+  {
+    "id": 45,
+    "type": "open",
+    "topic": "Mustamlaka davri",
+    "question": "1873-yilda Xiva xoni Muhammad Rahimxon II va general Kaufman o‘rtasida imzolangan shartnoma qaysi bog‘da tuzilgan? (Bog‘ nomini yozing)",
+    "answer": "Gandimiyon",
+    "explanation": "1873-yil 12-avgustda imzolangan Gandimiyon shartnomasiga ko‘ra Xiva xonligi Rossiya imperiyasi vassaliga aylangan."
+  },
+  {
+    "id": 46,
+    "type": "open",
+    "topic": "Jadidchilik",
+    "question": "1913-yilda Toshkentda 'Turkiy Guliston yoxud axloq' asarini yozgan ma'rifatparvar jadid kim?",
+    "answer": "Abdulla Avloniy",
+    "explanation": "Abdulla Avloniy yangi usul maktablari uchun 'Turkiy Guliston yoxud axloq' darsligini yaratgan."
+  },
+  {
+    "id": 47,
+    "type": "open",
+    "topic": "XX asr O‘zbekiston tarixi",
+    "question": "Qatag‘on yillarida (1938-yil 4-oktabr) otib tashlangan o‘zbek romanchiligi asoschisi, 'O‘tkan kunlar' asari muallifi kim?",
+    "answer": "Abdulla Qodiriy",
+    "explanation": "Abdulla Qodiriy 1937-yil 31-dekabrda hibsga olinib, 1938-yil 4-oktabrda Toshkentda qatl etilgan."
+  },
+  {
+    "id": 48,
+    "type": "open",
+    "topic": "Jahon tarixi",
+    "question": "Ikkinchi jahon urushida tub burilish yasagan Stalingrad jangi qaysi yili yakunlangan? (Faqat yilni yozing)",
+    "answer": "1943 | 1943-yil",
+    "explanation": "1942-yil iyulda boshlangan Stalingrad jangi 1943-yil 2-fevralda feldmarshal Paulyus armiyasining taslim bo‘lishi bilan tugagan."
+  },
+  {
+    "id": 49,
+    "type": "open",
+    "topic": "Jahon tarixi",
+    "question": "1989-yilda qulashi 'Sovuq urush' tugashi ramziga aylangan mashhur devor qaysi shaharda joylashgan edi? (Shahar nomini yozing)",
+    "answer": "Berlin",
+    "explanation": "1989-yil 9-noyabrda Berlin devorining qulashi Germaniyaning birlashishi va Sovuq urush yakunlanishini boshlab bergan."
+  },
+  {
+    "id": 50,
+    "type": "open",
+    "topic": "Mustaqil O‘zbekiston tarixi",
+    "question": "O‘zbekiston Respublikasining Konstitutsiyasi qaysi yili qabul qilingan? (Faqat yilni yozing)",
+    "answer": "1992 | 1992-yil",
+    "explanation": "O‘zbekiston Respublikasi Konstitutsiyasi 1992-yil 8-dekabrda Oliy Kengashning XI sessiyasida qabul qilingan."
+  },
+  {
+    "id": 106,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temur 1370-yilda Balxda kimni rasman Movarounnahr xoni deb e'lon qilib, o‘zi 'Sohibqiron' va 'Buyuk amir' unvonini oldi?",
+    "options": ["Suyurg‘atmishxon", "Mahmudxon", "Ilyosxo‘ja", "Amir Husayn"],
+    "answer": "Suyurg‘atmishxon",
+    "explanation": "1370-yil aprelida Balx qurultoyida chingiziy Suyurg‘atmishxon xon ko‘tarilgan, haqiqiy hokimiyat esa Amir Temur qo‘lida bo‘lgan."
+  },
+  {
+    "id": 107,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temurning Oltin O‘rda xoni To‘xtamishxonga qarshi ikkinchi yirik yurishi va jangi qaysi yili bo‘lib o‘tgan?",
+    "options": ["1395-yil aprel (Terek daryosi bo‘yida)", "1391-yil iyun (Qunduzcha)", "1388-yil (Xorazm yurishi)", "1398-yil (Hindiston yurishi)"],
+    "answer": "1395-yil aprel (Terek daryosi bo‘yida)",
+    "explanation": "1395-yil 15-aprelda Shimoliy Kavkazdagi Terek daryosi bo‘yida Amir Temur To‘xtamishxonni hal qiluvchi mag‘lubiyatga uchratgan."
+  },
+  {
+    "id": 108,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temur Hindistonga yurishi chog‘ida (1398-yil dekabr) Dehli sultoni Mahmudxon qo‘shinlarini qaysi daryo bo‘yida yenggan?",
+    "options": ["Jamna daryosi", "Hind (Sind) daryosi", "Gang daryosi", "Sirdaryo"],
+    "answer": "Jamna daryosi",
+    "explanation": "1398-yil 17-dekabrda Dehli yaqinidagi Jamna daryosi bo‘yida Amir Temur sulton Mahmud qo‘shinini tor-mor keltirgan."
+  },
+  {
+    "id": 109,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temur davlatida markaziy boshqaruvda devonbegi (bosh vazir)ga bo‘ysunuvchi nechta asosiy devon faoliyat yuritgan?",
+    "options": ["4 ta (soliq, yer, harbiy, xazina/vazirlik)", "7 ta", "10 ta", "2 ta"],
+    "answer": "4 ta (soliq, yer, harbiy, xazina/vazirlik)",
+    "explanation": "Amir Temur tuzuklarida moliya, soliq, mulk va qo‘shin ishlarini tartibga soluvchi 4 vazir (devon) tizimi belgilangan."
+  },
+  {
+    "id": 110,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Temuriylar davlatida hukmdor avlodiga mansub shaxslarga beriladigan yirik yer-mulk in'omi nima deb atalgan?",
+    "options": ["Suyurg‘ol", "Iqto", "Tanho", "Vaqf"],
+    "answer": "Suyurg‘ol",
+    "explanation": "Suyurg‘ol soliq imtiyozlari va ma'muriy huquqlarni ham o‘z ichiga olgan shartli-merosiy mulk shakli bo‘lgan."
+  },
+  {
+    "id": 111,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Samarqanddagi Registon maydonida Mirzo Ulug‘bek madrasasi qaysi yillarda qurilgan?",
+    "options": ["1417–1420-yillar", "1447–1451-yillar", "1370–1380-yillar", "1460–1466-yillar"],
+    "answer": "1417–1420-yillar",
+    "explanation": "Mirzo Ulug‘bek madrasasi 1417–1420-yillarda bunyod etilib, o‘z davrining yirik ilmiy markaziga aylangan."
+  },
+  {
+    "id": 112,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Samarqand rasadxonasida Mirzo Ulug‘bek bilan birga samarali ilmiy ish olib borgan mashhur astronom olimlar kimlar edi?",
+    "options": ["G‘iyosiddin Jamshid Koshiy va Qozizoda Rumiy", "Beruniy va Ibn Sino", "Al-Xorazmiy va Al-Farg‘oniy", "Buxoriy va Termiziy"],
+    "answer": "G‘iyosiddin Jamshid Koshiy va Qozizoda Rumiy",
+    "explanation": "Rasadxonada Qozizoda Rumiy, G‘iyosiddin Jamshid Koshiy va keyinchalik Ali Qushchi astronomiya hamda matematika bilan shug‘ullangan."
+  },
+  {
+    "id": 113,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "XV asrning ikkinchi yarmida Xuroson (markazi Hirot)da hukmronlik qilgan va madaniyat rivojiga katta hissa qo‘shgan temuriy hukmdor kim?",
+    "options": ["Husayn Boyqaro", "Shohrux", "Abu Said", "Badiuzzamon"],
+    "answer": "Husayn Boyqaro",
+    "explanation": "Sulton Husayn Boyqaro (1469–1506) davrida Hirotda Alisher Navoiy, Abdurahmon Jomiy, Kamoliddin Behzod kabi siymolar ijod qilgan."
+  },
+  {
+    "id": 114,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Alisher Navoiyning turkiy tilda yozilgan 'Xamsa' dostonlari turkumi nechanchi yillarda yaratilgan?",
+    "options": ["1483–1485-yillar", "1498–1499-yillar", "1469–1472-yillar", "1500–1501-yillar"],
+    "answer": "1483–1485-yillar",
+    "explanation": "Navoiy ikki yil ichida beshta yirik doston ('Hayrat ul-abror', 'Farhod va Shirin', 'Layli va Majnun', 'Sab'ai sayyor', 'Saddi Iskandariy') yaratgan."
+  },
+  {
+    "id": 115,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Zahiriddin Muhammad Bobur Hindistonda Boburiylar saltanatiga qaysi jangdagi g‘alabadan so‘ng asos solgan?",
+    "options": ["Panipat jangi (1526-yil)", "Konva (Khanua) jangi (1527-yil)", "G‘ajduvon jangi (1512-yil)", "Chausa jangi (1539-yil)"],
+    "answer": "Panipat jangi (1526-yil)",
+    "explanation": "1526-yil 21-aprelda Birinchi Panipat jangida Bobur Dehli sultoni Ibrohim Lo‘diyni yengib, Agra va Dehlini egallagan."
+  },
+  {
+    "id": 116,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temurning harbiy yurishlari va davlat boshqaruvini yoritgan tarixchi Nizomiddin Shomiyning asari qaysi?",
+    "options": ["Zafarnoma", "Matla'us-sa'dayn", "Boburnoma", "Habib us-siyar"],
+    "answer": "Zafarnoma",
+    "explanation": "Nizomiddin Shomiy Amir Temur buyrug‘i bilan 'Zafarnoma'ni yozgan; keyinchalik Sharafiddin Ali Yazdiy ham shu nomda asar yaratgan."
+  },
+  {
+    "id": 117,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temur saroyida (1404-yilda) bo‘lib, Samarqand va uning saroylari haqida batafsil kundalik yozgan ispan elchisi kim?",
+    "options": ["Ruy Gonzales de Klavixo", "Marko Polo", "Afanasii Nikitin", "Ibn Battuta"],
+    "answer": "Ruy Gonzales de Klavixo",
+    "explanation": "Kastiliya qiroli Genrix III elchisi Klavixo 1403–1406-yillardagi safarida Samarqand hayoti va Amir Temur qabulini tasvirlagan."
+  },
+  {
+    "id": 118,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "XV asrda yashagan mashhur tarixchi Abdurazzoq Samarqandiyning ko‘p jildlik tarixiy asari qanday nomlanadi?",
+    "options": ["Matla'us-sa'dayn va majma'ul-bahrayn", "Risolai tarixiya", "Tarixi Rashidiy", "Tabaqoti Akbariy"],
+    "answer": "Matla'us-sa'dayn va majma'ul-bahrayn",
+    "explanation": "Abdurazzoq Samarqandiy asarida XIV–XV asrlardagi Temuriylar va qo‘shni davlatlar tarixi batafsil bayon etilgan."
+  },
+  {
+    "id": 119,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Temuriylar davrida miniatyura san'atining yirik namoyandasi, 'Sharq Rafaeli' deb e'tirof etilgan musavvir kim?",
+    "options": ["Kamoliddin Behzod", "Mahmud Muzahhib", "Sultonali Mashhadiy", "Mirak Naqqosh"],
+    "answer": "Kamoliddin Behzod",
+    "explanation": "Hirot miniatyura maktabining yetakchisi Kamoliddin Behzod asarlaridagi hayotiylik va ranglar uyg‘unligi jahon san'atida yuksak baholanadi."
+  },
+  {
+    "id": 120,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "1507-yilda Shayboniyxon Hirotni egallashi bilan Xurosondagi temuriylar hukmronligiga barham berildi; o‘sha paytda Hirotda kim hukmronlik qilayotgan edi?",
+    "options": ["Badiuzzamon va Muzaffar Husayn", "Husayn Boyqaro", "Bobur", "Sulton Mahmud"],
+    "answer": "Badiuzzamon va Muzaffar Husayn",
+    "explanation": "Husayn Boyqaro vafotidan (1506) so‘ng o‘g‘illari Badiuzzamon va Muzaffar Husayn o‘rtasidagi kelishmovchilikdan foydalanib, Shayboniyxon Hirotni olgan."
+  },
+  {
+    "id": 121,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Muhammad Shayboniyxon qaysi yili Samarqand va Buxoroni egallab, Movarounnahrda Shayboniylar davlatiga asos solgan?",
+    "options": ["1500–1501-yillar", "1510-yil", "1494-yil", "1520-yil"],
+    "answer": "1500–1501-yillar",
+    "explanation": "Shayboniyxon 1500-yilda Samarqand va Buxoroni egallab, 1501-yilda Saroymulkxonim madrasasi yonida Bobur bilan jangda mustahkamlangan."
+  },
+  {
+    "id": 122,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "1510-yilda Marv yaqinidagi jangda Muhammad Shayboniyxon kimning qo‘shinlari bilan to‘qnashib halok bo‘lgan?",
+    "options": ["Safaviylar shohi Ismoil I", "Bobur", "Qosimxon", "Ubaydullaxon"],
+    "answer": "Safaviylar shohi Ismoil I",
+    "explanation": "1510-yil dekabrda Marv jangida Safaviylar shohi Ismoil I qo‘shinlari bilan to‘qnashuvda Shayboniyxon halok bo‘lgan."
+  },
+  {
+    "id": 123,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Buxoro xonligida XVI asrda markaziy hokimiyatni eng kuchaytirgan va poytaxtni Buxoroga ko‘chirgan shayboniy hukmdor kim?",
+    "options": ["Abdullaxon II", "Ubaydullaxon", "Ko‘chkunchixon", "Abu Said"],
+    "answer": "Abdullaxon II",
+    "explanation": "Abdullaxon II (rasman 1583–1598-yillarda xon, undan oldin ham davlatni boshqargan) Badaxshon, Xuroson va Toshkentni birlashtirgan."
+  },
+  {
+    "id": 124,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Ashtarxoniylar (Joniylar) sulolasidan bo‘lgan Subxonqulixon davrida Buxoroda qanday shifoxona (dorushifo) bunyod etilgan?",
+    "options": ["Subxonqulixon dorushifosi", "Mir Arab shifoxonasi", "Ulug‘bek dorushifosi", "Kukaldosh shifoxonasi"],
+    "answer": "Subxonqulixon dorushifosi",
+    "explanation": "Subxonqulixon (1681–1702) tibbiyotga e'tibor qaratib, Buxoroda dorushifo ochgan va tibbiy bilimlarni targ‘ib qilgan."
+  },
+  {
+    "id": 125,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Ashtarxoniylar davrida 1740-yilda Buxoro xonligini bosib olgan Eron hukmdori kim edi?",
+    "options": ["Nodirshoh Afshar", "Shoh Ismoil I", "Abbos I", "Karimxon Zand"],
+    "answer": "Nodirshoh Afshar",
+    "explanation": "1740-yilda Nodirshoh Buxoro va Xiva xonliklarini o‘ziga bo‘ysundirib, Abulfayzxonni rasman xon sifatida qoldirgan."
+  },
+  {
+    "id": 126,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Buxoro amirligida 1785–1800-yillarda hukmronlik qilgan va 'Amiri ma'sum' (gunohsiz/taqvodor amir) nomi bilan tanilgan hukmdor kim?",
+    "options": ["Amir Shohmurod", "Amir Haydar", "Amir Nasrullo", "Amir Muzaffar"],
+    "answer": "Amir Shohmurod",
+    "explanation": "Amir Shohmurod soliq va sud islohotlari o‘tkazib, qozixona faoliyatini tartibga solgan va zulum soliqlarning bir qismini bekor qilgan."
+  },
+  {
+    "id": 127,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Buxoro amirligida XIX asrda markaziy hokimiyat uchun kurashda beklar ustidan qattiq qo‘l siyosati yuritgan amir kim?",
+    "options": ["Amir Nasrullo", "Amir Shohmurod", "Amir Olimxon", "Amir Abdulahad"],
+    "answer": "Amir Nasrullo",
+    "explanation": "Amir Nasrullo (1827–1860) mayda bekliklarni (jumladan Shahrisabz va Kitobni) bo‘ysundirish uchun qattiq harbiy yurishlar olib borgan."
+  },
+  {
+    "id": 128,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Xiva xonligida 1806–1825-yillarda hukmronlik qilgan va Xivada mashhur 'Katta minora' (Kalta minor) qurilishini boshlagan xon kim?",
+    "options": ["Muhammad Rahimxon I", "Eltuzarxon", "Olloqulixon", "Muhammad Rahimxon II (Feruz)"],
+    "answer": "Muhammad Rahimxon I",
+    "explanation": "Muhammad Rahimxon I (1806–1825) Xorazm vohasini markazlashtirib, o‘z davrida islohotlar va obodonchilik ishlarini boshlagan."
+  },
+  {
+    "id": 129,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Xiva xonligida Olloqulixon madrasasi va Toshhovli saroyining asosiy qismlari qaysi hukmdor davrida bunyod etilgan?",
+    "options": ["Olloqulixon", "Muhammad Aminxon", "Sayid Muhammadxon", "Feruz"],
+    "answer": "Olloqulixon",
+    "explanation": "Olloqulixon (1825–1842) davrida Xiva me'morchiligi yuksak cho‘qqiga chiqib, Toshhovli saroyi va Olloqulixon madrasasi qurilgan."
+  },
+  {
+    "id": 130,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Xiva xonligida 1873–1910-yillarda hukmronlik qilgan, 'Feruz' taxallusi bilan she'rlar yozgan va bosmaxona tashkil etgan xon kim?",
+    "options": ["Muhammad Rahimxon II", "Olloqulixon", "Muhammad Aminxon", "Asfandiyorxon"],
+    "answer": "Muhammad Rahimxon II",
+    "explanation": "Muhammad Rahimxon II (Feruz) Xivada ilk litografiya (bosmaxona)ni tashkil etib, adabiyot va san'atga homiylik qilgan."
+  },
+  {
+    "id": 131,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Qo‘qon xonligiga XVIII asr boshlarida (taxminan 1709-yilda) asos solgan Ming sulolasi vakili kim?",
+    "options": ["Shohruhbiy", "Abdurahimbiy", "Irdona", "Norbo‘tabiy"],
+    "answer": "Shohruhbiy",
+    "explanation": "Dukchi (ming qabilasidan) Shohruhbiy Farg‘ona vodiysida mustaqil hokimiyatga asos solib, Qo‘qon davlatini boshlab bergan."
+  },
+  {
+    "id": 132,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Qo‘qon xonligida 'Amiriy' taxallusi bilan ijod qilgan, adabiy muhitni rivojlantirgan xon kim edi?",
+    "options": ["Umarxon", "Olimxon", "Madalixon", "Xudoyorxon"],
+    "answer": "Umarxon",
+    "explanation": "Umarxon (1810–1822) davrida Qo‘qon adabiy muhitida Nodira, Uvaysiy, Maxmur, Gulxaniy kabi shoirlar ijod qilgan."
+  },
+  {
+    "id": 133,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Qo‘qon xonligida XIX asr o‘rtalarida soliqlarning haddan tashqari ko‘payishi va o‘zaro nizolarga qarshi ko‘tarilgan yirik xalq qo‘zg‘oloni qanday atalgan?",
+    "options": ["Po‘latxon qo‘zg‘oloni (1873–1876)", "Dukchi Eshon qo‘zg‘oloni", "Vabo qo‘zg‘oloni", "Xiva qo‘zg‘oloni"],
+    "answer": "Po‘latxon qo‘zg‘oloni (1873–1876)",
+    "explanation": "Xudoyorxon soliq zulmiga qarshi boshlangan qo‘zg‘olon davomida Xudoyorxon taxtdan ag‘darilib, Rossiyaga qochgan."
+  },
+  {
+    "id": 134,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Qo‘qon xonligi Rossiya imperiyasi tomonidan qaysi yili uzil-kesil tugatilib, o‘rnida Farg‘ona viloyati tuzildi?",
+    "options": ["1876-yil", "1867-yil", "1868-yil", "1873-yil"],
+    "answer": "1876-yil",
+    "explanation": "1876-yil fevralda Qo‘qon xonligi tugatilib, hududi Turkiston general-gubernatorligi tarkibidagi Farg‘ona viloyatiga aylantirilgan."
+  },
+  {
+    "id": 135,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "XIX asr o‘rtalarida Qo‘qon xonligida 'Zarb ul-masal' asarini yozgan satirik shoir kim?",
+    "options": ["Gulxaniy", "Maxmur", "Nodira", "Uvaysiy"],
+    "answer": "Gulxaniy",
+    "explanation": "Muhammad Sharif Gulxaniy o‘zining 'Zarb ul-masal' asarida xalq maqollari va masallari orqali ijtimoiy illatlarni fosh etgan."
+  },
+  {
+    "id": 136,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Rossiya imperiyasi qo‘shinlari tomonidan Toshkent shahri qaysi yili bosib olingan?",
+    "options": ["1865-yil", "1867-yil", "1868-yil", "1873-yil"],
+    "answer": "1865-yil",
+    "explanation": "1865-yil iyun oyida general M.G. Chernyayev boshchiligidagi rus qo‘shinlari Toshkentni ishg‘ol qilgan."
+  },
+  {
+    "id": 137,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Turkiston general-gubernatorligida uyezdlar qanday ma'muriy birliklarga bo‘lingan?",
+    "options": ["Volostlar va oqsoqolliklar (ovullar)", "Guberniyalar va tumanlar", "Bekliklar va amlokdorliklar", "Kantonlar va o‘lkalar"],
+    "answer": "Volostlar va oqsoqolliklar (ovullar)",
+    "explanation": "1867-yilgi Nizomga ko‘ra viloyatlar uyezdlarga, uyezdlar volostlarga, volostlar esa oqsoqollik (qishloq/ovul)larga bo‘lingan."
+  },
+  {
+    "id": 138,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1892-yilda Toshkentda aholi o‘rtasida tarqalgan kasallikka qarshi chor-tadbirlarga norozilik sifatida ko‘tarilgan qo‘zg‘olon nima deb ataladi?",
+    "options": ["Vabo (xolera) isyoni", "Toshkent qo‘zg‘oloni", "Mardikorlik qo‘zg‘oloni", "Chirchiq qo‘zg‘oloni"],
+    "answer": "Vabo (xolera) isyoni",
+    "explanation": "1892-yil yozida vabo epidemiyasi vaqtida mustamlaka ma'muriyatining dafn marosimlariga aralashuvi Toshkentda norozilik qo‘zg‘oloniga sabab bo‘lgan."
+  },
+  {
+    "id": 139,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1916-yil 25-iyundagi podsho farmoniga binoan Turkiston va dasht viloyatlari aholisidan qanday ishga safarbarlik e'lon qilindi?",
+    "options": ["Front orti (qora) ishlariga mardikorlikka olish", "Harbiy xizmatga chaqirish", "Paxta yig‘im-terimiga safarbarlik", "Temir yo‘l qurilishiga majburiy soliq"],
+    "answer": "Front orti (qora) ishlariga mardikorlikka olish",
+    "explanation": "Birinchi jahon urushi davrida 19–43 yoshdagi erkaklarni front ortidagi mudofaa va transport ishlariga olish to‘g‘risidagi farmon butun Turkistonda qo‘zg‘olonlarga sabab bo‘ldi."
+  },
+  {
+    "id": 140,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1916-yilgi xalq qo‘zg‘oloni markazlaridan biri bo‘lgan Jizzax qo‘zg‘oloniga kim boshchilik qilgan?",
+    "options": ["Nazarboy qo‘rboshi (va Eshonxo‘ja)", "Dukchi Eshon", "Madaminbek", "Qurbonjon dodxoh"],
+    "answer": "Nazarboy qo‘rboshi (va Eshonxo‘ja)",
+    "explanation": "1916-yil iyul oyida Jizzaxda ko‘tarilgan qo‘zg‘olon shiddatli tus olib, chor qo‘shinlari tomonidan qattiq bostirilgan."
+  },
+  {
+    "id": 141,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Turkistonda ilk jadid ('usuli jadid') maktabini ochgan ma'rifatparvar kim?",
+    "options": ["Munavvarqori Abdurashidxonov", "Mahmudxo‘ja Behbudiy", "Abdurauf Fitrat", "Abdulla Avloniy"],
+    "answer": "Munavvarqori Abdurashidxonov",
+    "explanation": "Munavvarqori Abdurashidxonov XX asr boshlarida Toshkentda yangi usul maktabi ochib, darsliklar va gazetalarni yo‘lga qo‘ygan."
+  },
+  {
+    "id": 142,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Mahmudxo‘ja Behbudiy tomonidan 1913-yilda Samarqandda nashr etila boshlangan mashhur jurnal qaysi?",
+    "options": ["Oyina", "Sadoi Turkiston", "Taraqqiy", "Al-Isloh"],
+    "answer": "Oyina",
+    "explanation": "'Oyina' jurnali (1913–1915) milliy uyg‘onish, til, ta'lim va jahon yangiliklarini targ‘ib etgan muhim nashr bo‘lgan."
+  },
+  {
+    "id": 143,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Abdurauf Fitratning Buxoro amirligidagi ijtimoiy-siyosiy ahvolni tanqidiy tahlil qilgan asari qaysi?",
+    "options": ["Munozara (va Hind sayyohi bayonoti)", "Turkiy guliston", "Padarkush", "Kecha va kunduz"],
+    "answer": "Munozara (va Hind sayyohi bayonoti)",
+    "explanation": "Fitrat 'Munozara' va 'Hind sayyohi bayonoti' asarlarida ma'rifat, islohot va taraqqiyot g‘oyalarini ilgari surgan."
+  },
+  {
+    "id": 144,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1906-yilda Toshkentda chiqa boshlagan va Turkistondagi ilk milliy-demokratik gazetalardan biri sanalgan nashr qaysi?",
+    "options": ["Taraqqiy", "Sadoi Farg‘ona", "Najot", "Hurriyat"],
+    "answer": "Taraqqiy",
+    "explanation": "1906-yilda Ismoil Obidov muharrirligida 'Taraqqiy' gazetasi nashr etila boshlagan."
+  },
+  {
+    "id": 145,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1914-yilda Samarqandda Ubaydulla Xo‘jayev muharrirligida chiqa boshlagan gazeta qaysi?",
+    "options": ["Sadoi Turkiston", "Oyina", "Xurshid", "Buxoroi Sharif"],
+    "answer": "Sadoi Turkiston",
+    "explanation": "'Sadoi Turkiston' gazetasi Turkiston jadidlari va ziyolilarining ijtimoiy-siyosiy qarashlarini yoritgan."
+  },
+  {
+    "id": 146,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temur o‘zining davlat boshqaruvi va harbiy strategiyasiga oid qoidalarini qaysi asarida jamlagan? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "TEMUR TUZUKLARI | TUZUKOTI TEMURIY",
+    "explanation": "'Temur tuzuklari'da davlatni idora etish, qo‘shin, elchilik, soliq va adolat tamoyillari bayon etilgan."
+  },
+  {
+    "id": 147,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temur 1336-yil 9-aprelda hozirgi Qashqadaryo viloyatining qaysi shahri yaqinidagi Xoja Ilg‘or qishlog‘ida tug‘ilgan? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "SHAHRISABZ | KESH",
+    "explanation": "Amir Temur qadimiy Kesh (hozirgi Shahrisabz) shahri yaqinidagi Xoja Ilg‘or qishlog‘ida tavallud topgan."
+  },
+  {
+    "id": 148,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temur 1405-yil 18-fevralda Xitoyga yurish chog‘ida qaysi shaharda vafot etgan? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "O'TROR | OTROR",
+    "explanation": "Amir Temur qish faslida Sirdaryo bo‘yidagi O‘tror shahrida vafot etib, jasadi Samarqandga keltirilgan va Go‘ri Amirga dafn etilgan."
+  },
+  {
+    "id": 149,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Mirzo Ulug‘bekning Samarqand yaqinidagi rasadxonasi qaysi tepalikda qurilgan? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "KO'HAK | CHO'PONOTA",
+    "explanation": "Mirzo Ulug‘bek rasadxonasi 1428–1429-yillarda Samarqand shimolidagi Ko‘hak (Cho‘ponota) tepaligida bunyod etilgan."
+  },
+  {
+    "id": 150,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Alisher Navoiyning 'Muhokamat ul-lug‘atayn' asari qaysi yilda yozilgan? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "1499 | 1499-YIL",
+    "explanation": "Alisher Navoiy 1499-yilda turkiy tilning boyligi va imkoniyatlarini fors-tojik tili bilan qiyoslab 'Muhokamat ul-lug‘atayn'ni yozgan."
+  },
+  {
+    "id": 151,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Zahiriddin Muhammad Boburning Hindistondagi hayoti, yurishlari va tabiati aks etgan memuar asari nima deb ataladi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "BOBURNOMA | VAQOE",
+    "explanation": "Boburning 'Boburnoma' ('Va qoe') asari o‘zbek nasrining va tarixiy memuar adabiyotining yuksak namunasidir."
+  },
+  {
+    "id": 152,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Samarqanddagi Shohizinda majmuasining shakllanishi qaysi buyuk zot nomi bilan bog‘liq? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "QUSAM IBN ABBAS | QUSAM IBN ABBOS",
+    "explanation": "Payg‘ambarimiz Muhammad (s.a.v.)ning amakivachchalari Qusam ibn Abbos r.a. maqbarasi atrofida Shohizinda ansambli shakllangan."
+  },
+  {
+    "id": 153,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temur buyrug‘i bilan Shahrisabzda qurilgan ulkan saroy nima deb ataladi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "AQSAROY | OQSAROY",
+    "explanation": "1380-yillarda Shahrisabzda bunyod etilgan Oqsaroy peshtoqida 'Agar bizning qudratimizga shubha qilsang, binolarimizga boq' degan yozuv bo‘lgan."
+  },
+  {
+    "id": 154,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Mirzo Ulug‘bekning to‘liq ismi Mirzo Muhammad Tarag‘ay bo‘lib, u qaysi yili tug‘ilgan? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "1394 | 1394-YIL",
+    "explanation": "Mirzo Ulug‘bek 1394-yil 22-martda Sultoniya shahrida (Amir Temurning harbiy yurishi paytida) tug‘ilgan."
+  },
+  {
+    "id": 155,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Samarqanddagi Bibixonim jome masjidi qaysi yillarda qurilgan? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "1399–1404 | 1399-1404",
+    "explanation": "Hindiston yurishidan qaytgach, Amir Temur 1399-yilda Samarqandda ulkan Bibixonim jome masjidini qurishni boshlagan."
+  },
+  {
+    "id": 156,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Buxoro xonligida XVI asrda yashagan, 'Buxoro xonligining oltin asri'ga asos solgan hukmdor kim? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "ABDULLAXON II | ABDULLAXON",
+    "explanation": "Abdullaxon II davrida savdo, hunarmandchilik, madrasa qurilishi va markaziy hokimiyat sezilarli kuchaygan."
+  },
+  {
+    "id": 157,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Xiva xonligida XIX asr boshlarida saroy tarixchisi bo‘lgan, 'Firdavs ul-iqbol' va 'Shajarai turk' asarlari bilan bog‘liq tarixchi kim? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "MUNIS | SHERMUHAMMAD MUNIS",
+    "explanation": "Shermuhammad Munis Xorazm tarixiga oid 'Firdavs ul-iqbol' asarini boshlagan, uni Ogahiy davom ettirgan."
+  },
+  {
+    "id": 158,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Xiva xonligida Munis boshlagan tarixiy asarni davom ettirgan va 'Riyoz ud-davla' asarini yozgan tarixchi-shoir kim? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "OGAHIY | MUHAMMAD RIZO OGAHIY",
+    "explanation": "Muhammad Rizo Ogahiy Xiva xonligi tarixiga oid bir qancha muhim tarixiy asarlar va devonlar yaratgan."
+  },
+  {
+    "id": 159,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Qo‘qon xonligida XIX asrda yashagan shoira, Umarxonning rafiqasi, 'Maknuna' taxallusi bilan ham ijod qilgan shoir kim? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "NODIRA | MOHLAROYIM NODIRA",
+    "explanation": "Mohlaroyim Nodira (1792–1842) o‘zbek va fors-tojik tillarida g‘azallar yozib, Qo‘qon adabiy muhitida yetakchi o‘rin tutgan."
+  },
+  {
+    "id": 160,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Qo‘qon xonligida XIX asrning birinchi yarmida ijod qilgan va 'Voqeoti Xudoyorxon' asari yozilgan davr hukmdori kim? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "XUDOYORXON",
+    "explanation": "Xudoyorxon Qo‘qon xonligida uch marta taxtga chiqqan va uning davridagi voqealar Avaz Muhammad Attor tomonidan yozib qoldirilgan."
+  },
+  {
+    "id": 161,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Buxoro xonligida XVII asrda yashagan mashhur tarixchi Mahmud ibn Vali qaysi ko‘p jildlik asarni yozgan? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "BAHR UL-ASROR | BAHRUL ASROR",
+    "explanation": "Mahmud ibn Vali 'Bahr ul-asror fi manaqib il-axyor' asarida jahon va O‘rta Osiyo tarixiga oid qimmatli ma'lumotlar keltirgan."
+  },
+  {
+    "id": 162,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Buxoro amirligida bosh vazir lavozimi nima deb atalgan? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "QO'SHBEGI",
+    "explanation": "Buxoro amirligida eng yuqori ma'muriy va moliyaviy mansabdor shaxs 'Qo‘shbegi' deb atalgan."
+  },
+  {
+    "id": 163,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Xiva xonligida XIX asr o‘rtalarida Xivaning ichki qal'asi — Ichan Qal'ada qurilgan mashhur madrasa va minora qaysi hukmdor nomi bilan bog‘liq? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "MUHAMMAD AMINXON",
+    "explanation": "Muhammad Aminxon madrasasi va uning yonidagi Kalta minora qurilishi 1851–1855-yillarda boshlangan."
+  },
+  {
+    "id": 164,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Qo‘qon xonligida Xudoyorxon tomonidan qurdirilgan ulkan saroy qaysi shaharda joylashgan? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "QO'QON",
+    "explanation": "Qo‘qon markazida qurilgan Xudoyorxon o‘rdasi (saroyi) XIX asr me'morchiligining yorqin yodgorligidir."
+  },
+  {
+    "id": 165,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Buxoro amirligining so‘nggi hukmdori kim edi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "AMIR OLIMXON | OLIMXON",
+    "explanation": "Sayid Olimxon 1910–1920-yillarda Buxoro amiri bo‘lib, 1920-yil sentabrda Buxoro xalq inqilobi natijasida taxtdan ag‘darilgan."
+  },
+  {
+    "id": 166,
+    "type": "open",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1868-yilda Rossiya imperiyasi qo‘shinlari tomonidan egallangan qadimiy shahar qaysi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "SAMARQAND",
+    "explanation": "1868-yil may oyida Samarqand rus qo‘shinlari tomonidan egallangan va Zarafshon okrugi markaziga aylantirilgan."
+  },
+  {
+    "id": 167,
+    "type": "open",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1912-yilda Buxoroda jadidlar tomonidan chiqarila boshlangan ilk o‘zbek tilidagi gazeta qaysi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "BUXOROI SHARIF",
+    "explanation": "'Buxoroi Sharif' (1912-yil mart) O‘rta Osiyodagi ilk milliy gazetalardan biri bo‘lib, Mirza Jalol Yusufzoda muharrirligida chiqqan."
+  },
+  {
+    "id": 168,
+    "type": "open",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Abdulla Avloniyning yangi usul maktablari uchun yozgan mashhur axloqiy-tarbiyaviy asari nomi nima? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "TURKIY GULISTON YOXUD AXLOQ",
+    "explanation": "1913-yilda yozilgan 'Turkiy Guliston yoxud axloq' asarida fazilat, illat, ilm, mehnat va vatanparvarlik tarannum etilgan."
+  },
+  {
+    "id": 169,
+    "type": "open",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1916-yilgi xalq qo‘zg‘oloni chog‘ida Farg‘ona vodiysida xalq tomonidan 'Xon' deb e'lon qilingan qo‘zg‘olon rahbari kim edi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "TEPYAQO'RG'ON QO'ZIQUL | QO'ZIQUL",
+    "explanation": "1916-yil oktabrda Farg‘ona vodiysidagi qo‘zg‘olonlarda Tepaqo‘rg‘onlik Qo‘ziqul xon ko‘tarilgan."
+  },
+  {
+    "id": 170,
+    "type": "open",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Turkiston jadidchilik harakatining yirik namoyandasi, 'Oyina' jurnali asoschisi va 'Padarkush' pyesasi muallifi kim? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "MAHMUDXO'JA BEHBUDIY | BEHBUDIY",
+    "explanation": "Mahmudxo‘ja Behbudiy (1875–1919) Turkistonda jadidchilikning yetakchi mafkurachisi va jamoat arbobi bo‘lgan."
+  },
+  {
+    "id": 171,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Turkistonda birinchi temir yo‘l liniyasi (Kaspiyorti temir yo‘li) qaysi shaharlargacha yetkazilgan?",
+    "options": ["Samarqand va Toshkentgacha", "Xiva va Urganchgacha", "Nukus va Chimboygacha", "Termizgacha"],
+    "answer": "Samarqand va Toshkentgacha",
+    "explanation": "1888-yilda Samarqandgacha, XIX asr oxirida esa Toshkent va Farg‘ona vodiysigacha temir yo‘l tarmog‘i qurilgan."
+  },
+  {
+    "id": 172,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Mustamlaka davrida Turkistonda paxta yakkahokimligi kuchayishi oqibatida qaysi ekin maydonlari qisqara boshladi?",
+    "options": ["G‘alla (don) va poliz ekinlari", "Sholi va zig‘ir", "Kartoshka va sabzi", "Makka va soya"],
+    "answer": "G‘alla (don) va poliz ekinlari",
+    "explanation": "Rossiya to‘qimachilik sanoatini arzon xomashyo bilan ta'minlash maqsadida g‘alla o‘rniga paxta ekish kengaytirilib, oziq-ovqat mustaqilligi zaiflashgan."
+  },
+  {
+    "id": 173,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1910-yilda Buxoroda yosh jadidlar tomonidan tuzilgan tashkilot qanday nomlangan?",
+    "options": ["Yosh buxoroliklar partiyasi", "Sho‘roi Islomiya", "Turk Adam Markaziyati", "Ittifoq"],
+    "answer": "Yosh buxoroliklar partiyasi",
+    "explanation": "1910-yilda Abdulvohid Burhonov, Fitrat, Fayzulla Xo‘jayev kabi taraqqiyparvarlar 'Yosh buxoroliklar' harakatiga asos solgan."
+  },
+  {
+    "id": 174,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1917-yil mart oyida Toshkentda tashkil etilgan va keng ijtimoiy qatlamlarni birlashtirgan jadid tashkiloti qaysi?",
+    "options": ["Sho‘roi Islomiya", "Yosh xivaliklar", "Milliy ittifoq", "Ozodlik"],
+    "answer": "Sho‘roi Islomiya",
+    "explanation": "1917-yil martda Munavvarqori boshchiligida 'Sho‘roi Islomiya' jamiyati tuzilib, muxtoriyat va islohotlar g‘oyasini ilgari surgan."
+  },
+  {
+    "id": 175,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1917-yil iyun oyida ulamolar tomonidan tuzilgan tashkilot qanday nomlangan?",
+    "options": ["Sho‘roi Ulamo", "Sho‘roi Islomiya", "Turkiston Muxtoriyati", "Birlik"],
+    "answer": "Sho‘roi Ulamo",
+    "explanation": "1917-yil iyunida 'Sho‘roi Ulamo' tashkiloti tuzilgan bo‘lib, keyinchalik Turkiston Muxtoriyati atrofidagi jarayonlarda ishtirok etgan."
+  },
+  {
+    "id": 176,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temur davlatida elchilar va savdogarlarning xavfsizligini ta'minlash uchun yo‘l bo‘ylarida nimalar barpo etilgan?",
+    "options": ["Rabot va karvonsaroylar", "Qasrlar", "Bojxona qal'alari", "Qorovulxonalar"],
+    "answer": "Rabot va karvonsaroylar",
+    "explanation": "Savdo-sotiq va xalqaro aloqalarni rivojlantirish maqsadida karvon yo‘llari bo‘ylab ko‘plab rabotlar, ko‘priklar va karvonsaroylar qurilgan."
+  },
+  {
+    "id": 177,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Samarqand atrofida Amir Temur tomonidan barpo etilgan mashhur bog‘lardan biri qaysi?",
+    "options": ["Bog‘i Shamol (yoki Bog‘i Behisht, Bog‘i Dilkusho)", "Bog‘i Eram", "Bog‘i Bobur", "Bog‘i Safed"],
+    "answer": "Bog‘i Shamol (yoki Bog‘i Behisht, Bog‘i Dilkusho)",
+    "explanation": "Amir Temur Samarqand atrofida o‘ndan ortiq go‘zal bog‘lar (Bog‘i Shamol, Bog‘i Dilkusho, Bog‘i Naqshijahon, Bog‘i Behisht va b.) yaratgan."
+  },
+  {
+    "id": 178,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Buxoro amirligida soliq yig‘uvchi mansabdor shaxs qanday atalgan?",
+    "options": ["Amlokdor", "Dodxoh", "Inoq", "Devonbegi"],
+    "answer": "Amlokdor",
+    "explanation": "Amlok yerlaridan xiroj va boshqa soliqlarni yig‘ish bilan shug‘ullanuvchi amaldor 'amlokdor' deb atalgan."
+  },
+  {
+    "id": 179,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Xiva xonligida xonning eng yaqin maslahatchisi va nufuzli mansabdorlaridan biri bo‘lgan unvon nima?",
+    "options": ["Inoq (yoki Mehtar)", "Amlokdor", "Ra'is", "Muftiy"],
+    "answer": "Inoq (yoki Mehtar)",
+    "explanation": "Xiva xonligida inoq va mehtar davlat boshqaruvi hamda moliyasida muhim rol o‘ynagan."
+  },
+  {
+    "id": 180,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Jadidchilik harakatining asosiy maqsadi nima edi?",
+    "options": ["Milliy taraqqiyot, zamonaviy ta'lim, madaniyat va ozodlikka erishish", "Mustamlakachilikni saqlab qolish", "Faqat harbiy yurishlar uyushtirish", "Savdoni to‘xtatish"],
+    "answer": "Milliy taraqqiyot, zamonaviy ta'lim, madaniyat va ozodlikka erishish",
+    "explanation": "Jadidlar xalqni jaholat va qoloqlikdan olib chiqish, yangi usul maktablarini ko‘paytirish, matbuot va teatrni rivojlantirish orqali milliy yuksalishga intilgan."
+  },
+  {
+    "id": 181,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Mirzo Ulug‘bekning 'Ziji jadidi Ko‘ragoniy' asarida necha yulduzning o‘rni va holati aniqlangan edi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "1018",
+    "explanation": "Samarqand rasadxonasida olib borilgan kuzatishlar natijasida 1018 ta yulduzning astronomik jadvali tuzilgan."
+  },
+  {
+    "id": 182,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Alisher Navoiyning o‘zbek tilida yozgan ilk yirik dostoni qaysi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "HAYRAT UL-ABROR",
+    "explanation": "'Hayrat ul-abror' (1483) 'Xamsa'ning birinchi dostoni bo‘lib, falsafiy-axloqiy masalalarni qamrab oladi."
+  },
+  {
+    "id": 183,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Muhammad Shayboniyxonning o‘z she'rlari va falsafiy qarashlari aks etgan asari qaysi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "BAHR UL-HUDO | DEVON",
+    "explanation": "Shayboniyxon 'Bahr ul-hudo' asari hamda turkiy she'rlar devonini yozib qoldirgan."
+  },
+  {
+    "id": 184,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Buxoro xonligida Abdullaxon II davrida qurilgan mashhur madrasa (1588–1590) qaysi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "MODARIYHON | MODARIXON",
+    "explanation": "Buxorodagi Modariyxon madrasasi Abdullaxon II tomonidan onasi sharafiga bunyod etilgan."
+  },
+  {
+    "id": 185,
+    "type": "open",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1876-yilda Qo‘qon xonligi tugatilgach, uning o‘rnida tashkil etilgan viloyat qaysi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "FARG'ONA | FARGONA VILOYATI",
+    "explanation": "Qo‘qon xonligi hududida Rossiya imperiyasi ma'muriyati tomonidan Farg‘ona viloyati tuzilgan."
+  },
+  {
+    "id": 186,
+    "type": "open",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1898-yilgi Andijon qo‘zg‘oloni rahbari Muhammad Ali eshon qaysi qishloqdan edi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "MINGTEPA",
+    "explanation": "Muhammad Ali eshon (Dukchi Eshon) Farg‘ona vodiysidagi Mingtepa qishlog‘ida yashab, qo‘zg‘olonga boshchilik qilgan."
+  },
+  {
+    "id": 187,
+    "type": "open",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Turkistonda birinchi o‘zbek milliy teatri sahnasida 1914-yilda qo‘yilgan drama qaysi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "PADARKUSH",
+    "explanation": "Mahmudxo‘ja Behbudiyning 'Padarkush yoxud o‘qimagan bolaning holi' dramasi 1914-yil 15-yanvarda Samarqandda sahnalashtirilgan."
+  },
+  {
+    "id": 188,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temur qaysi yilda hokimiyat tepasiga (Movarounnahr boshqaruviga) kelgan? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "1370 | 1370-YIL",
+    "explanation": "1370-yilda Balxda o‘tkazilgan qurultoyda Amir Temur Movarounnahr amiri sifatida e'tirof etilgan."
+  },
+  {
+    "id": 189,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "1500-yilda Shayboniyxon tomonidan egallangan, Temuriylar davlatining markazi bo‘lgan shahar qaysi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "SAMARQAND",
+    "explanation": "1500-yilda Shayboniyxon Samarqandni egallab, Movarounnahrda Shayboniylar hokimiyatini o‘rnatishga kirishgan."
+  },
+  {
+    "id": 190,
+    "type": "open",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Turkiston general-gubernatorligining markazi qaysi shahar edi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "TOSHKENT",
+    "explanation": "1867-yilda tuzilgan Turkiston general-gubernatorligining markazi Toshkent shahri bo‘lgan."
+  },
+  {
+    "id": 191,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temurning harbiy qo‘shinida o‘nlik, yuzlik, minglik va tuman qo‘shinlari boshliqlari qanday atalgan?",
+    "options": ["O‘nboshi, yuzboshi, mingboshi, amirul-umaro (beklarbegi)", "Sarkarda, mirzo, qozi, naqib", "Yasoqchi, dodxoh, inoq, ra'is", "Muhtasib, mirshab, qorachi, tarxon"],
+    "answer": "O‘nboshi, yuzboshi, mingboshi, amirul-umaro (beklarbegi)",
+    "explanation": "Amir Temur qo‘shini o‘nlik tizim asosida tashkil etilib, qattiq intizom va tayyorgarlikka tayangan."
+  },
+  {
+    "id": 192,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Buxoro xonligida Shayboniylar davrida savdo va hunarmandchilik markazi sifatida rivojlangan shaharlar qaysilar edi?",
+    "options": ["Buxoro, Samarqand, Qarshi, Balx", "Xiva, Urganch, Nukus", "Qo‘qon, Marg‘ilon, Andijon", "Toshkent, Chimkent, Turkiston"],
+    "answer": "Buxoro, Samarqand, Qarshi, Balx",
+    "explanation": "Shayboniylar davrida Buxoro, Samarqand va Balx yirik iqtisodiy, madaniy va savdo markazlari bo‘lgan."
+  },
+  {
+    "id": 193,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1917-yilgi Fevral inqilobidan keyin Turkistonda Muvaqqat hukumatning ijroiya organi sifatida nima tuzildi?",
+    "options": ["Turkiston qo‘mitasi", "Turkiston Muxtoriyati", "Xalq Komissarlari Soveti", "Buxoro Xalq Soveti"],
+    "answer": "Turkiston qo‘mitasi",
+    "explanation": "1917-yil aprel oyida Muvaqqat hukumat qarori bilan Turkiston qo‘mitasi tuzilib, uning tarkibiga mahalliy vakillar ham kiritilgan."
+  },
+  {
+    "id": 194,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1917-yil noyabrda e'lon qilingan Turkiston Muxtoriyati hukumati raisi etib kim saylangan edi?",
+    "options": ["Muhammadjon Tinishboyev (keyinchalik Mustafo Cho‘qay)", "Mahmudxo‘ja Behbudiy", "Abdulla Avloniy", "Fayzulla Xo‘jayev"],
+    "answer": "Muhammadjon Tinishboyev (keyinchalik Mustafo Cho‘qay)",
+    "explanation": "Qo‘qon qurultoyida dastlab M. Tinishboyev hukumat raisi, keyin esa Mustafo Cho‘qay rais etib saylangan."
+  },
+  {
+    "id": 195,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Turkiston Muxtoriyati hukumati bolsheviklar qo‘shinlari tomonidan qachon tor-mor etildi?",
+    "options": ["1918-yil fevral oyida", "1917-yil oktabr oyida", "1920-yil sentabr oyida", "1924-yil oktabr oyida"],
+    "answer": "1918-yil fevral oyida",
+    "explanation": "1918-yil fevralda Qo‘qon shahriga harbiy kuch tashlanib, Turkiston Muxtoriyati zo‘ravonlik bilan tugatilgan."
+  },
+  {
+    "id": 196,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Samarqanddagi Amir Temur maqbarasi nima deb ataladi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "GO'RI AMIR | GORI AMIR",
+    "explanation": "Samarqanddagi Go‘ri Amir maqbarasida Amir Temur va temuriy shahzodalar (Ulug‘bek, Shohrux, Mironshoh) dafn etilgan."
+  },
+  {
+    "id": 197,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Xiva xonligida XIX asrda yashagan, 'Gulshan' madrasasi va tarixiy yilnomalar bilan bog‘liq shahar qaysi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "XIVA",
+    "explanation": "Xiva shahri Xiva xonligining poytaxti va yirik madaniy-me'moriy markazi bo‘lgan."
+  },
+  {
+    "id": 198,
+    "type": "open",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1916-yilda Turkistonda mardikorlikka olishga qarshi ko‘tarilgan qo‘zg‘olon nechanchi yilda boshlangan? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "1916 | 1916-YIL",
+    "explanation": "1916-yil yozida 25-iyundagi farmonga javoban Turkiston va dasht o‘lkalarida yirik qo‘zg‘olonlar boshlangan."
+  },
+  {
+    "id": 199,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Mirzo Ulug‘bekning otasi, Xuroson va Movarounnahrni boshqargan temuriy hukmdor kim edi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "SHOHRUX | SHOHRUX MIRZO",
+    "explanation": "Amir Temur vafotidan keyin (1405–1447) Shohrux Mirzo temuriylar saltanatining oliy hukmdori bo‘lgan."
+  },
+  {
+    "id": 200,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Buxoro amirligida mang‘itlar sulolasiga asos solgan shaxsning ismi nima? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "MUHAMMAD RAHIMBIY | MUHAMMAD RAHIM",
+    "explanation": "Muhammad Rahimbiy 1747-yilda hokimiyatni qo‘lga olib, 1756-yilda amir unvonini qabul qilgan."
+  },
+  {
+    "id": 201,
+    "type": "closed",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Amir Temur davrida adabiyot va ilm-fan rivojida muhim o‘rin tutgan, lekin ko‘proq Shohrux va Ulug‘bek davrida gullagan soha qaysi?",
+    "options": ["Astronomiya, matematika, tarix va adabiyot", "Faqat dengizchilik", "Kino san'ati", "Temir yo‘l muhandisligi"],
+    "answer": "Astronomiya, matematika, tarix va adabiyot",
+    "explanation": "Temuriylar davrida aniq fanlar, tarixnavislik, she'riyat, hattotlik va me'morchilik yuksak darajaga ko‘tarilgan."
+  },
+  {
+    "id": 202,
+    "type": "closed",
+    "topic": "Xonliklar davri",
+    "question": "Xiva xonligida 'Qorovulbegi' qanday vazifani bajargan?",
+    "options": ["Tartib-intizom va xavfsizlik/soqchilik ishlarini nazorat qilgan", "Soliq yig‘gan", "Madrasa darslarini o‘tgan", "Tangalar zarb qilgan"],
+    "answer": "Tartib-intizom va xavfsizlik/soqchilik ishlarini nazorat qilgan",
+    "explanation": "Qorovulbegi shahar va saroy xavfsizligi, tartib-intizom hamda navbatchilik ishlarini boshqargan."
+  },
+  {
+    "id": 203,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Jadidlar nima sababdan 'yangi usul' (usuli savtiya) maktablarini tashkil etishga alohida e'tibor qaratdilar?",
+    "options": ["Qisqa muddatda savodxonlikni oshirish va zamonaviy fanlarni o‘rgatish uchun", "An'anaviy bilimlarni butunlay yo‘qotish uchun", "Faqat xorijiy tillarni o‘rgatish uchun", "Soliq yig‘ishni osonlashtirish uchun"],
+    "answer": "Qisqa muddatda savodxonlikni oshirish va zamonaviy fanlarni o‘rgatish uchun",
+    "explanation": "Tovush usuli (usuli savtiya) bolalarga tezroq o‘qish va yozishni o‘rgatib, ona tili, arifmetika, geografiya va tarixni o‘zlashtirishga imkon bergan."
+  },
+  {
+    "id": 204,
+    "type": "closed",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "1917-yilgi Turkiston Muxtoriyati e'lon qilingan qurultoy qaysi shaharda bo‘lib o‘tgan?",
+    "options": ["Qo‘qon", "Toshkent", "Samarqand", "Buxoro"],
+    "answer": "Qo‘qon",
+    "explanation": "1917-yil 26–28-noyabr kunlari Qo‘qonda o‘tkazilgan IV favqulodda Butunturkiston musulmonlar qurultoyida Muxtoriyat e'lon qilingan."
+  },
+  {
+    "id": 205,
+    "type": "open",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Turkiston Muxtoriyati qaysi yilda e'lon qilingan? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "1917 | 1917-YIL",
+    "explanation": "Turkiston Muxtoriyati 1917-yil 27-noyabrda e'lon qilingan."
+  },
+  {
+    "id": 206,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Samarqanddagi Registon ansambliga kiruvchi, Ulug‘bek madrasasi ro‘parasida joylashgan madrasa qaysi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "SHERDOR | SHERDOR MADRASASI",
+    "explanation": "Sherdor madrasasi (XVII asr, Yalangto‘sh Bahodir tomonidan) Registon maydonidagi Ulug‘bek madrasasi qarshisida qurilgan."
+  },
+  {
+    "id": 207,
+    "type": "open",
+    "topic": "Xonliklar davri",
+    "question": "Buxoro xonligida XVI asrda yashagan, 'Tarixi Abulxayrxoniy' yoki 'Shayboniynoma' bilan bog‘liq mashhur asar mualliflaridan biri bo‘lgan Kamoliddin Binoiy kimning saroyida xizmat qilgan? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "SHAYBONIYXON | MUHAMMAD SHAYBONIYXON",
+    "explanation": "Kamoliddin Binoiy Shayboniyxonning harbiy yurishlari va hayotini 'Shayboniynoma' asarida yoritgan."
+  },
+  {
+    "id": 208,
+    "type": "open",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Abdulla Qodiriyning XX asr boshidagi Turkiston hayotini aks ettirgan ilk o‘zbek romanlaridan biri qaysi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "O'TKAN KUNLAR | OTKAN KUNLAR",
+    "explanation": "'O‘tkan kunlar' romani XIX asr o‘rtalari – XX asr boshidagi ijtimoiy-siyosiy voqealar fonida o‘zbek xalqining hayotini ko‘rsatadi."
+  },
+  {
+    "id": 209,
+    "type": "open",
+    "topic": "Amir Temur va Temuriylar",
+    "question": "Temuriylar davrida Xuroson poytaxti qaysi shahar edi? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "HIROT",
+    "explanation": "Shohrux va Husayn Boyqaro davrlarida Hirot Xuroson markazi hamda yirik madaniy markaz bo‘lgan."
+  },
+  {
+    "id": 210,
+    "type": "open",
+    "topic": "Mustamlaka davri va Jadidchilik",
+    "question": "Jadidlarning 'Millat nega halok bo‘ldi?' degan g‘oyasi asosida xalqni uyg‘otishga qaratilgan harakati nima deb atalgan? (Faqat Katta Bosma va lotin alifbosida yozing)",
+    "answer": "JADIDCHILIK | MA'RIFATPARVARLIK",
+    "explanation": "Jadidchilik milliy uyg‘onish va ma'rifatparvarlik harakati sifatida xalqni zamonaviy bilim va ozodlik sari yetaklagan."
+  }
+]
