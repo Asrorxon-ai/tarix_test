@@ -12,6 +12,33 @@ function shuffleArray(array) {
   return arr;
 }
 
+// Bazadagi dublikat savollarni olib tashlash va har bir savolga noyob ichki kalit berish
+function deduplicateQuestions(data) {
+  if (!Array.isArray(data)) return [];
+  const seenText = new Set();
+  const seenId = new Set();
+  const unique = [];
+
+  data.forEach((item, index) => {
+    if (!item || !item.question) return;
+    const normalizedText = String(item.question).trim().toLowerCase();
+    const rawId = item.id !== undefined && item.id !== null ? String(item.id).trim() : "";
+
+    if (seenText.has(normalizedText)) return;
+    if (rawId && seenId.has(rawId)) return;
+
+    seenText.add(normalizedText);
+    if (rawId) seenId.add(rawId);
+
+    unique.push({
+      ...item,
+      id: rawId || `q_${index + 1}`,
+    });
+  });
+
+  return unique;
+}
+
 function getCertificateTitle(percent) {
   if (percent >= 86) return "A+ (Oliy daraja — Milliy sertifikat)";
   if (percent >= 75) return "A daraja — Milliy sertifikat";
@@ -39,7 +66,9 @@ export default function App() {
   useEffect(() => {
     fetch("/questions.json")
       .then((res) => res.json())
-      .then((data) => setAllBank(data))
+      .then((data) => {
+        setAllBank(deduplicateQuestions(data));
+      })
       .catch((err) => console.error("Bazani yuklashda xato:", err));
   }, []);
 
@@ -49,19 +78,24 @@ export default function App() {
       return;
     }
 
-    const closedPool = allBank.filter((q) => q.type === "closed");
-    const openPool = allBank.filter((q) => q.type === "open");
+    const cleanBank = deduplicateQuestions(allBank);
+    const closedPool = cleanBank.filter((q) => q.type === "closed");
+    const openPool = cleanBank.filter((q) => q.type === "open");
 
     const selectedClosed = shuffleArray(closedPool)
       .slice(0, 30)
       .map((q) => ({
         ...q,
-        options: shuffleArray(q.options),
+        options: Array.isArray(q.options) ? shuffleArray(q.options) : [],
       }));
 
     const selectedOpen = shuffleArray(openPool).slice(0, 15);
 
     setQuestions([...selectedClosed, ...selectedOpen]);
+    setCurrentIndex(0);
+    setAnswers({});
+    setTimeLeft(150 * 60);
+    setSubmitted(false);
     setStarted(true);
   };
 
@@ -100,14 +134,16 @@ export default function App() {
     if (!userRawVal || !userRawVal.trim()) return false;
 
     if (q.type === "closed") {
-      return userRawVal.trim() === q.answer.trim();
+      return userRawVal.trim() === String(q.answer || "").trim();
     } else {
       const val = userRawVal.trim();
       const isStrictLatinUpper = /^[A-Z0-9\s\-'ʻ’]+$/.test(val);
       if (!isStrictLatinUpper || val !== val.toUpperCase()) {
         return false;
       }
-      const validAnswers = q.answer.split("|").map((a) => a.trim().toUpperCase());
+      const validAnswers = String(q.answer || "")
+        .split("|")
+        .map((a) => a.trim().toUpperCase());
       return validAnswers.includes(val);
     }
   };
@@ -252,7 +288,7 @@ export default function App() {
           }}
         >
           <strong>📌 Imtihon tartibi:</strong>
-          <br />• Bazadagi <strong>{allBank.length} ta</strong> savoldan sizga tasodifiy 45 ta savol tushadi.
+          <br />• Bazadagi <strong>{allBank.length} ta</strong> noyob savoldan sizga 45 ta savol tushadi (har biri faqat 1 marta).
           <br />• 31–45 yozma savollarni <strong>FAQAT KATTA BOSMA</strong> va lotin alifbosida yozing.
           <br />• Natijalar saytda emas, <strong>faqat Telegram guruhda</strong> ko‘rinadi.
         </div>
@@ -447,7 +483,7 @@ export default function App() {
       </div>
 
       <div
-        key={currentIndex}
+        key={currentQ.id}
         className="animate__animated animate__fadeInUp animate__faster"
         style={{
           border: "1.5px solid var(--coffee-border)",
@@ -473,7 +509,7 @@ export default function App() {
             <strong style={{ fontSize: "15px", color: "var(--coffee-dark)" }}>
               {currentIndex + 1}-savol
             </strong>{" "}
-            • {currentQ.type === "closed" ? "Yopiq test (1–30)" : "Yozma savol (31–45)"}
+            - {currentQ.type === "closed" ? "Yopiq test (1–30)" : "Yozma savol (31–45)"}
           </span>
 
           <span
@@ -502,7 +538,7 @@ export default function App() {
 
               return (
                 <button
-                  key={i}
+                  key={`${currentQ.id}_${i}`}
                   className={`coffee-option ${isSelected ? "selected" : ""}`}
                   onClick={() => handleClosedSelect(currentQ.id, opt)}
                   style={{
